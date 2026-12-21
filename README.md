@@ -1,5 +1,3 @@
-# Data-Mining-Project
-
 # Adult Income Prediction with Naive Bayes
 
 A data mining project that predicts whether a person earns more than $50K a year.
