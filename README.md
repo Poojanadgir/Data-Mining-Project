@@ -2,7 +2,7 @@
 
 # Adult Income Prediction with Naive Bayes
 
-A group data mining project that predicts whether a person earns more than $50K a year.
+A data mining project that predicts whether a person earns more than $50K a year.
 
 ## Data
 UCI Adult Census Income: 48,842 rows, 14 features
